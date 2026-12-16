@@ -1,3 +1,22 @@
-data/
+# Downloaded datasets and generated artifacts
+/data/
+/outputs/
+/checkpoints/
+
+# Python and Jupyter
 .venv/
+__pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and macOS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
